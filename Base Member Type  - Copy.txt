@@ -1,0 +1,9 @@
+| Base Member Type | Inheritance Mode | Accessible in Derived Class | Accessible in `main()` via Base Object | Accessible in `main()` via Derived Object |
+| ---------------- | ---------------- | --------------------------- | -------------------------------------- | ----------------------------------------- |
+| `public`         | `public`         | ✅ as `public`               | ✅                                      | ✅                                         |
+| `public`         | `protected`      | ✅ as `protected`            | ✅                                      | ❌                                         |
+| `public`         | `private`        | ✅ as `private`              | ✅                                      | ❌                                         |
+| `protected`      | `public`         | ✅ as `protected`            | ❌                                      | ❌                                         |
+| `protected`      | `protected`      | ✅ as `protected`            | ❌                                      | ❌                                         |
+| `protected`      | `private`        | ✅ as `private`              | ❌                                      | ❌                                         |
+| `private`        | any              | ❌ (not inherited)           | ❌                                      | ❌                                         |

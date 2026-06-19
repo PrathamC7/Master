@@ -1,0 +1,31 @@
+# Videos
+*.mp4
+*.avi
+*.mov
+
+# Archives
+*.zip
+*.rar
+*.7z
+
+# Java
+*.class
+target/
+
+# Node
+node_modules/
+
+# Eclipse/STS
+.metadata/
+.settings/
+.project
+.classpath
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+*.png
+*.c
+*.cpp

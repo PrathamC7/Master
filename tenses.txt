@@ -1,0 +1,6 @@
+| **Tense / Aspect** | **Indefinite (Simple)** | **Continuous (Progressive)** | **Perfect**    | **Perfect Continuous**  | **All Four (Usage Summary)**                                                                                                            |
+| ------------------ | ----------------------- | ---------------------------- | -------------- | ----------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| **Present**        | V₁ / V₁+s               | is/am/are + V₁+ing           | has/have + V₃  | has/have been + V₁+ing  | ✅ Facts, habits<br>✅ Actions happening now<br>✅ Past actions with effect<br>✅ Action started in past and still continuing               |
+| **Past**           | V₂                      | was/were + V₁+ing            | had + V₃       | had been + V₁+ing       | ✅ Completed action in past<br>✅ Ongoing past action<br>✅ Past before another past<br>✅ Past continuous action before another            |
+| **Future**         | will + V₁               | will be + V₁+ing             | will have + V₃ | will have been + V₁+ing | ✅ Future decisions/predictions<br>✅ Future ongoing action<br>✅ Completed before future time<br>✅ Action continuing up to a future point |
+

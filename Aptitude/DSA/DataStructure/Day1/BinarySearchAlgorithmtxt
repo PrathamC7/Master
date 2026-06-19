@@ -1,0 +1,13 @@
+Algorithm				
+1. Enter the key to be searched				
+2. Calculate the left, right and mid index				
+	a. left=0			
+	b. right=size-1			
+	c. mid=(left+right)/2			
+3. Compare the element at mid with the key				
+	key==arr[mid]			
+	i. if key is found return the index			
+	ii. If the key is not found, continue with step 4			
+4.  Check if the key is greater or smaller to the mid element				
+if key is smaller then continue your search in left sub array				
+if key is greater then continue your search in right sub array				
